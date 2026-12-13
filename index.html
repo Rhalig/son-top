@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="Yirmi dört kişi arenaya girer, yalnızca biri çıkar. 61. Oyunlar'da hayatta kalmak için her kararın kaderini belirler.">
+  <meta property="og:title" content="Son Top — 61. Oyunlar">
+  <meta property="og:description" content="Yirmi dört kişi arenaya girer, biri çıkar. Gong çalmadan önce verdiğin her karar bahis oranını değiştirir.">
+  <meta property="og:type" content="website">
+  <title>Son Top — 61. Oyunlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Ana içeriğe atla</a>
+
+  <header class="console-header">
+    <div class="console-header-inner">
+      <div class="header-left">
+        <button type="button" class="brand-link" id="btn-brand-home" aria-label="Son Top ana sayfasına dön">
+          <span class="signal-sq" aria-hidden="true"></span>
+          <span>SON TOP</span>
+        </button>
+        <span class="header-sep" aria-hidden="true">/</span>
+        <span class="header-phase" id="header-phase">61. Oyunlar</span>
+      </div>
+
+      <nav class="header-right" aria-label="Üst menü">
+        <button type="button" class="hdr-btn hidden" id="btn-nav-home">Ana Sayfa</button>
+        <button type="button" class="hdr-btn" id="btn-nav-rules">Nasıl Çalışır</button>
+        <button type="button" class="hdr-btn" id="btn-sound" aria-pressed="true" aria-label="Ses efektlerini aç veya kapat">
+          <span id="sound-label">Ses: Açık</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="console-main" tabindex="-1">
+    <div id="app" aria-live="polite"></div>
+  </main>
+
+  <footer class="console-footer">
+    <div class="console-footer-inner">
+      <span>61. Oyunlar · Oyun Kurucu Konsolu</span>
+      <span>Ücretsiz, bağımsız hayatta kalma oyunu. Özgün karakterler ve Türkçe anlatım.</span>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
